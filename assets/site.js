@@ -15,7 +15,7 @@ document.querySelectorAll('.message-form').forEach(form=>{
   if(invalid){error.textContent='Заполните поле «'+invalid.closest('label').childNodes[0].textContent.trim()+'».';error.hidden=false;invalid.focus();return;}
   const lines=['Здравствуйте! Обращаюсь с сайта LatAvto54.','Услуга: '+(new FormData(form).get('service')||form.dataset.service)];
   form.querySelectorAll('input,textarea').forEach(el=>{const v=el.value.trim();if(v){const label=el.closest('label').childNodes[0].textContent.trim();lines.push(label+': '+v);}});
-  message=lines.join('\n');preview.textContent=message;wa.href='https://wa.me/79231319005?text='+encodeURIComponent(message);form.hidden=true;result.hidden=false;wa.focus();
+  message=lines.join('\n');preview.textContent=message;wa.href='https://wa.me/79538748213?text='+encodeURIComponent(message);form.hidden=true;result.hidden=false;wa.focus();
  });
  result.querySelector('.edit-message').addEventListener('click',()=>{result.hidden=true;form.hidden=false;status.textContent='';form.querySelector('input,select,textarea').focus();});
  result.querySelector('.copy-message').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(message);status.textContent='Текст скопирован.';}catch{status.textContent='Не удалось скопировать автоматически. Выделите текст сообщения и скопируйте его вручную.';}});
